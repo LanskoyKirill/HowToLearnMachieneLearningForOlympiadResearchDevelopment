@@ -1,0 +1,9 @@
+title: "Машинное обучение для олимпиад и исследований — Learning ML"
+description: "Ресурсы по машинному обучению, ИИ, глубокому обучению, линейной алгебре и математическому анализу. Machine learning for olympiads, research and development."
+lang: ru
+url: "https://lanskoykirill.github.io"
+baseurl: "/HowToLearnMachieneLearningForOlympiadResearchDevelopment"
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
